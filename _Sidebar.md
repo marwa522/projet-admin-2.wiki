@@ -1,9 +1,9 @@
 ## Table des matières
 1. [Sujet et Groupe](https://github.com/marwa522/projet-admin-2/wiki/)
 2. [Analyse du besoin et choix d'une infrastructure Cloud](https://github.com/marwa522/projet-admin-2/wiki/Analyse-de-besoin-choix-infrastructure-cloud)
-    * []()
-    * []()
-    * []()
+    * [analyse du besoin]()
+    * [analyse de l'architecture]()
+    * [choix des solution logicielles]()
     * []()
     * []()
 3. [Analyse du besoin et choix d'une solution pour le service web]()

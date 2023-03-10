@@ -17,4 +17,4 @@
     * []()
     * []()
 5. [Schémas réseaux de projet]()
-6. [Bibliographies]() 
+6. [Bibliographies](https://github.com/marwa522/projet-admin-2/wiki/Bibliographies) 

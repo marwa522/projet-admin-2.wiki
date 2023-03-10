@@ -3,7 +3,7 @@
 
 # Analyse de l'architecture
 
-# Choix des solution logicielles
+# Choix des solutions logicielles
 
 
 # Synthèse de la solution finale et de son architecture 

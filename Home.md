@@ -7,7 +7,7 @@ Chennaoui Marwa | marwa522 | Cloud
 Verkyndt Jerome | jeromeVerkyndt | mail
 Dewez Kelian | |web
 
-# Sujet de projet
+# Description du projet
 
 
 

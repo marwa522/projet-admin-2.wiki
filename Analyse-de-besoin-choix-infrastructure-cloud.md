@@ -6,6 +6,7 @@ L’entreprise souhaite une délocalisation de ses services DNS, Web et mail dan
 ## les besoins techniques:
 
 ¤ un cloud doit héberger toutes les services de l'entreprises et sera exploitée par plusieurs types d’utilisateurs c'est pour ça il doit contenir deux partie:
+
  -une privé pour les employés de l’entreprise et les utilisateurs des services internes.
 
  -l'autre public pour les Les clients de l’entreprise.

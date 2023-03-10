@@ -23,13 +23,9 @@ L'infrastructure en tant que service (IaaS) contient les blocs de construction f
 ### Plate-forme en tant que service (PaaS)
 Grâce au service PaaS, les entreprises n'ont plus besoin de gérer l'infrastructure sous-jacente (en règle générale, le matériel et les systèmes d'exploitation) et vous pouvez vous concentrer sur le déploiement et la gestion de vos applications. Vous êtes ainsi plus efficace, car vous n'avez pas à vous soucier de l'approvisionnement des ressources, de la planification des capacités, de la maintenance logicielle, de l'application de correctifs ou de toute autre charge indifférenciée liée à l'exécution de votre application.
 
-### Logiciel en tant que service (SaaS)
+### Conteneurs as-a-service (CaaS)
 
-Le logiciel en tant que service offre un produit final qui est exécuté et géré par le prestataire de services. Dans la plupart des cas, les personnes qui font référence au service Saas pensent aux applications des utilisateurs finaux. Avec une offre SaaS, vous n'avez pas à vous soucier de la gestion du service ou de celle de l'infrastructure sous-jacente. Vous devez juste réfléchir à l'utilisation de ce logiciel spécifique. Une messagerie Web dans laquelle vous pouvez envoyer et recevoir des e-mails sans avoir à gérer des ajouts de fonctionnalités ni à effectuer la maintenance des serveurs et des systèmes d'exploitation sur lesquels elle s'exécute est un exemple courant d'application SaaS.
-
-
-
-
+Le CaaS (conteneurs as-a-service) est un service en paiement à l’utilisation basé sur le cloud qui donne aux entreprises le moyen de gérer leurs applications virtualisées, leurs clusters et leurs  afin de faciliter et d’accélérer les déploiements.
 
 # Choix des solutions logicielles
 
@@ -38,5 +34,6 @@ Le logiciel en tant que service offre un produit final qui est exécuté et gér
 
 # Synthèse de la solution finale et de son architecture 
 
-¤ La solution PaaS est un modèle conçu essentiellement pour les développeurs, afin qu’ils puissent porter leur attention sur le développement et le déploiement des applications. La solution IaaS est flexible, en plus d’offrir une base de stockage des données.
-Finalement, le modèle SaaS est probablement le modèle qui répond le mieux à un besoin professionnel Puisque aussi le coût mensuel ou annuel est généralement très abordable, car il ne nécessite aucune dépense en matériel ou en installation, pour accéder à votre compte, vous devez simplement être connecté à internet.
+¤Pour conclure je choisis le Caas grâce à sa flexibilité de l’entreprise et la éduction des coûts parce que l’utilisation de CaaS permet à une organisation de ne payer que les services utilisés, tels que l’équilibrage des charges, la planification et les instances de calcul. Le CaaS peut également aider les clients à réduire les coûts d’infrastructure, de licences logicielles et d’exploitation.
+
+¤

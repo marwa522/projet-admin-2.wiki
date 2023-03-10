@@ -38,4 +38,5 @@ Le logiciel en tant que service offre un produit final qui est exécuté et gér
 
 # Synthèse de la solution finale et de son architecture 
 
-¤ Pour conclure le meilleur modèle du cloud computing et celui de IaaS parce que le service IaaS offre le niveau le plus élevé de flexibilité et de contrôle de gestion en ce qui concerne les ressources informatiques. Ce services est très similaire aux ressources informatiques existantes avec lesquelles les services informatiques et les développeurs sont aujourd'hui familiarisés.
+¤ La solution PaaS est un modèle conçu essentiellement pour les développeurs, afin qu’ils puissent porter leur attention sur le développement et le déploiement des applications. La solution IaaS est flexible, en plus d’offrir une base de stockage des données.
+Finalement, le modèle SaaS est probablement le modèle qui répond le mieux à un besoin professionnel Puisque aussi le coût mensuel ou annuel est généralement très abordable, car il ne nécessite aucune dépense en matériel ou en installation, pour accéder à votre compte, vous devez simplement être connecté à internet.

@@ -13,9 +13,10 @@ L’entreprise souhaite une délocalisation de ses services DNS, Web et mail dan
 
 ¤  l’intégration des critères "Développement Durable"  dans le choix effectué du cloud .
 
-il existe plusieurs types de cloud computing (IaaS, PaaS, SaaS, CaaS, FaaS)
-
 # Analyse de l'architecture
+
+l existe plusieurs types de cloud computing (IaaS, PaaS, SaaS, CaaS, FaaS)
+
 
 # Choix des solutions logicielles
 

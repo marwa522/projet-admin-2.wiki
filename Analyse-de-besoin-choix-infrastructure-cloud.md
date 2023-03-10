@@ -36,4 +36,16 @@ Le CaaS (conteneurs as-a-service) est un service en paiement à l’utilisation 
 
 ¤Pour conclure je choisis le Caas grâce à sa flexibilité de l’entreprise et la éduction des coûts parce que l’utilisation de CaaS permet à une organisation de ne payer que les services utilisés, tels que l’équilibrage des charges, la planification et les instances de calcul. Le CaaS peut également aider les clients à réduire les coûts d’infrastructure, de licences logicielles et d’exploitation.
 
-¤
+¤Je vais finalement choisir Azure Monitor  parce qu’il garde un œil proactif sur les performances des conteneurs et leur disponibilité.
+Certaines des fonctionnalités populaires qu'il offre :
+    • Interagit directement avec Docker, ce qui supprime la complexité et les API supplémentaires inutiles
+
+    • Fournit une sécurité de niveau entreprise à exécuter Linux moderne et traditionnel ou des applications Windows dans un conteneur docker
+
+    • Donne une distribution Linux personnalisée pour la meilleure expérience docker
+
+    • Fonction d'auto-nettoyage et de guérison pour les conteneurs inutilisés et insalubres
+
+    • Exécute le script docker-diagnose pour informer le personnel de support de docker si un problème est rencontré dans le rapport de bogue
+
+    • Prend en charge les applications et les micro-services traditionnels

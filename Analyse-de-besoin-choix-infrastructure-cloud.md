@@ -15,7 +15,7 @@ L’entreprise souhaite une délocalisation de ses services DNS, Web et mail dan
 
 # Analyse de l'architecture
 
-l existe plusieurs types de cloud computing (IaaS, PaaS, SaaS, CaaS, FaaS)
+Il existe plusieurs types de cloud computing (IaaS, PaaS, SaaS, CaaS, FaaS)
 
 
 # Choix des solutions logicielles
